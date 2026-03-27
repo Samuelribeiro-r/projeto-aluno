@@ -1,0 +1,32 @@
+npm i -y
+
+npm i express
+
+npm i sequelize
+
+npm i nodemon
+
+
+Express
+
+Na linha de código, `Express` (ou Express.js) é uma biblioteca (framework) para Node.js, utilizada para criar servidores web e APIs de forma rápida e minimalista
+
+Sequelize
+
+O `Sequelize` é um ORM (Object-Relational Mapping) baseado em promessas para Node.js, utilizado para interagir com bancos de dados relacionais como PostgreSQL, MySQL, MariaDB, SQLite e SQL Server.
+
+Nodemon
+
+`Nodemon` é uma ferramenta de linha de comando para Node.js que monitora alterações nos arquivos do projeto e reinicia automaticamente o servidor, agilizando o desenvolvimento.
+
+package.json
+
+O arquivo `package.json` é o arquivo central de configuração e manifesto de um projeto Node.js, contendo metadados, dependências e scripts executáveis. Ele é usado pelo gerenciador de pacotes do Node (npm) e outras ferramentas como o Yarn para gerenciar o ciclo de vida de um projeto, desde a instalação até a publicação. 
+
+package-lock.json
+
+O arquivo é gerado automaticamente pela CLI-(Interface de Linha de Comando) do npm (Node Package Manager) para registrar a versão exata, a localização da fonte e o hash de integridade de cada pacote instalado e suas subdependências. Isso garante que cada membro da equipe, sistema de integração contínua (CI) e ambiente de implantação instale exatamente a mesma árvore de dependências , garantindo builds consistentes e reproduzíveis.
+
+Node-moduels
+
+"Node-modules" geralmente se refere ao node_modules diretório em um projeto Node.js, que serve como repositório para todos os pacotes externos e dependências necessários para a execução desse projeto.
